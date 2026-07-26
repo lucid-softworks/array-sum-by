@@ -1,6 +1,6 @@
 {
   "name": "@lucid-softworks/array-sum-by",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Sum numeric keys selected from an array.",
   "keywords": [
     "array",
